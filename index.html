@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of ProWebs - Web Design, Flyers, Visit Cards, QR Codes">
+    <meta name="keywords" content="ProWebs, Web Design, Flyers, Visit Cards, QR Codes, Portfolio">
+    <meta name="author" content="ProWebs">
+    <meta name="color-scheme" content="dark light">
+    <title data-i18n="site.title">ProWebs | Digital Solutions</title>
+    <link rel="canonical" href="https://www.prowebs.page.gd">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.css">
+    <!-- Favicons -->
+    <link rel="icon" href="IMGS/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="IMGS/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="IMGS/favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="IMGS/favicon_io/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <!-- Performance (safe, additive) -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+    <link rel="dns-prefetch" href="//unpkg.com">
+    <!-- Robots -->
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ProWebs">
+    <meta property="og:title" content="ProWebs | Digital Solutions">
+    <meta property="og:description" content="Portfolio of ProWebs — Web Design, Flyers, Visit Cards, QR Codes. Graphic Design, Web & Branding.">
+    <meta property="og:url" content="https://www.prowebs.page.gd/">
+    <meta property="og:image" content="https://www.prowebs.page.gd/IMGS/og-image.jpg">
+    <meta property="og:image:alt" content="ProWebs logo and showcase montage">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Preload hero image (improves LCP) -->
+    <link rel="preload" as="image" href="IMGS/hero.jpg" imagesrcset="IMGS/hero.jpg" imagesizes="100vw">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ProWebs | Digital Solutions">
+    <meta name="twitter:description" content="Graphic Design, Web & Branding by Danial Zia.">
+    <meta name="twitter:image" content="https://www.prowebs.example/IMGS/og-image.jpg">
+
+    <!-- Theming -->
+    <meta name="theme-color" content="#0f1120">
+    <meta name="color-scheme" content="dark light">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="ProWebs">
+
+    <!-- Scripts -->
+    <script src="script.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style></style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+              <a href="#hero" aria-label="ProWebs Home" data-i18n-attr-title="nav.logoTitle" title="ProWebs Home">
+                <img src="IMGS/LOGOTransparent.png" alt="ProWebs Logo" data-i18n-attr-alt="nav.logoAlt">
+              </a>
+            </div>
+            <!-- Optional header switch (kept; footer one remains too) 
+            <div class="lang-switch" aria-label="Language">
+              <button data-lang="es" aria-pressed="false">ES</button>
+              <button data-lang="en" aria-pressed="true">EN</button>
+            </div>-->
+            <ul class="nav-links">
+                <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+                <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <i data-feather="menu"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1 data-i18n="hero.title">ProWebs</h1>
+            <p data-i18n="hero.subtitle">Graphic Design, Web & Branding</p>
+            <a href="#contact" class="btn" data-i18n="hero.cta">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2 data-i18n="services.title">My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-feather="globe"></i>
+                    </div>
+                    <h3 data-i18n="services.web.title">Web Design</h3>
+                    <p data-i18n="services.web.desc">Custom, responsive websites that look great on any device and help your business stand out online.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-feather="file-text"></i>
+                    </div>
+                    <h3 data-i18n="services.flyers.title">Flyers</h3>
+                    <p data-i18n="services.flyers.desc">Eye-catching flyers designed to promote your business, event, or special offer effectively.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-feather="credit-card"></i>
+                    </div>
+                    <h3 data-i18n="services.cards.title">Visit Cards</h3>
+                    <p data-i18n="services.cards.desc">Professional business cards that make a lasting impression and help you network effectively.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-feather="maximize-2"></i>
+                    </div>
+                    <h3 data-i18n="services.qr.title">QR Codes</h3>
+                    <p data-i18n="services.qr.desc">Custom QR codes that link to your website, contact info, or special promotions for easy sharing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="container">
+            <h2 data-i18n="portfolio.title">My Work</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="IMGS/web-design.jpg" alt="Project 1" class="portfolio-img" data-i18n-attr-alt="portfolio.item1.alt">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.item1.title">Web Design Project</h3>
+                        <p data-i18n="portfolio.item1.desc">Modern and responsive website design for small businesses.</p>
+                        <a href="#contact" class="btn" data-i18n="portfolio.view">Send Message</a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="IMGS/business-flyers.jpg" alt="Project 2" class="portfolio-img" data-i18n-attr-alt="portfolio.item2.alt">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.item2.title">Business Flyers</h3>
+                        <p data-i18n="portfolio.item2.desc">Series of promotional flyers for local businesses to attract new customers.</p>
+                        <a href="#contact" class="btn" data-i18n="portfolio.view">Send Message</a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="IMGS/business-card.jpg" alt="Project 3" class="portfolio-img" data-i18n-attr-alt="portfolio.item3.alt">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.item3.title">Visit Cards</h3>
+                        <p data-i18n="portfolio.item3.desc">Minimalist business card design for a professional consultant.</p>
+                        <a href="#contact" class="btn" data-i18n="portfolio.view">Send Message</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 data-i18n="contact.title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 data-i18n="contact.info">Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-feather="phone"></i>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact.phone.label">Phone</h4>
+                            <a href="tel:+34642789386" class="phone-link">+34 642 789 386</a><br>
+                            <a href="https://wa.me/34642789386" class="whatsapp-link" target="_blank" class="whatsapp-link">WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-feather="mail"></i>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact.email.label">Email</h4>
+                            <a href="mailto:dalzi0389@gmail.com" class="email-link">dalzi0389@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-feather="map-pin"></i>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact.location.label">Location</h4>
+                            <p>
+                                <a href="https://www.google.com/maps/place/Torremolinos,+Spain/" 
+                                target="_blank" 
+                                rel="noopener noreferrer" 
+                                class="map-link">
+                                Torremolinos, Spain
+                                </a>
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name"
+                                   required data-i18n-attr-placeholder="form.name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email"
+                                   required data-i18n-attr-placeholder="form.email">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Subject"
+                                   data-i18n-attr-placeholder="form.subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Your Message" required
+                                      data-i18n-attr-placeholder="form.message"></textarea>
+                        </div>
+                        <button type="submit" class="btn" data-i18n="form.send">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/THCoder1" target="_blank" class="social-link" aria-label="GitHub">
+              <i data-feather="github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/danial-zia-34806028b/" target="_blank" class="social-link" aria-label="LinkedIn">
+              <i data-feather="linkedin"></i>
+            </a>
+        </div>
+
+        <!-- Language Switch (footer) -->
+        <div class="lang-switch" aria-label="Language">
+            <button data-lang="en">EN</button>
+            <button data-lang="es">ES</button>
+        </div>
+
+        <p data-i18n="footer.copy">
+          &copy; <script>document.write(new Date().getFullYear())</script> ProWebs. All rights reserved.
+        </p>
+
+        <span>
+    <a target="_blank" href="https://icons8.com/icon/BcWr8NBOsovH/portfolio">Portfolio</a>
+    icono de <a target="_blank" href="https://icons8.com">Icons8</a>
+  </span>
+</footer>
+
+    <script>feather.replace();</script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.prowebs.page.gd/#website",
+      "url": "https://www.prowebs.page.gd/",
+      "name": "ProWebs",
+      "inLanguage": "en",
+      "description": "Portfolio of Danial Zia — Web Design, Flyers, Visit Cards, QR Codes.",
+      "publisher": { "@id": "https://www.prowebs.page.gd/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.prowebs.page.gd/#organization",
+      "name": "ProWebs",
+      "url": "https://www.prowebs.page.gd/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.prowebs.page.gd/IMGS/LOGOTransparent.png"
+      },
+      "sameAs": [
+        "https://github.com/THCoder1",
+        "https://www.linkedin.com/in/danial-zia-34806028b/"
+      ],
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "dalzi0389@gmail.com",
+        "telephone": "+34 642 789 386",
+        "areaServed": "ES",
+        "availableLanguage": ["en","es"]
+      }]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.prowebs.page.gd/#webpage",
+      "url": "https://www.prowebs.page.gd/",
+      "name": "ProWebs | Digital Solutions",
+      "isPartOf": { "@id": "https://www.prowebs.page.gd/#website" },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.prowebs.page.gd/IMGS/og-image.jpg"
+      },
+      "about": { "@id": "https://www.prowebs.page.gd/#organization" }
+    }
+  ]
+}
+</script>
+<!-- WhatsApp Floating Button (mobile only) -->
+<a href="https://wa.me/34642789386?text=Hi%20ProWebs!%20I%27d%20like%20a%20quote.%20"
+   class="whatsapp-fab"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat on WhatsApp">
+  <!-- Inline WhatsApp SVG (no extra libs needed) -->
+  <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+    <path d="M19.11 17.53c-.29-.17-1.69-.93-1.95-1.03-.26-.1-.45-.16-.64.16-.19.32-.74 1.02-.9 1.23-.16.21-.33.24-.62.08-.29-.17-1.23-.45-2.35-1.43-.87-.74-1.46-1.66-1.63-1.95-.17-.29-.02-.45.15-.62.15-.15.32-.41.48-.62.16-.21.21-.35.32-.58.11-.24.06-.45-.03-.62-.1-.17-.64-1.54-.88-2.1-.23-.56-.47-.48-.64-.48-.17 0-.36-.02-.55-.02s-.51.07-.78.35c-.27.29-1.02 1-1.02 2.45s1.05 2.84 1.2 3.04c.15.21 2.07 3.17 5.02 4.45.7.3 1.25.47 1.68.6.71.23 1.36.2 1.87.12.57-.08 1.69-.69 1.93-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.2-.55-.36zM16.02 4c-6.62 0-12 5.35-12 11.95 0 2.11.55 4.08 1.51 5.8L4 28l6.4-1.68c1.67.91 3.58 1.43 5.62 1.43 6.62 0 12-5.35 12-11.95S22.64 4 16.02 4zm0 21.52c-1.86 0-3.6-.56-5.05-1.52l-.36-.23-3.79.99 1.02-3.69-.24-.38c-.9-1.46-1.42-3.16-1.42-4.99 0-5.15 4.23-9.33 9.41-9.33 5.18 0 9.41 4.18 9.41 9.33s-4.22 9.33-9.41 9.33z"/>
+  </svg>
+</a>
+</body>
+</html>
